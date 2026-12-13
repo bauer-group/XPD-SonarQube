@@ -4,6 +4,17 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [1.4.16](https://github.com/bauer-group/XPD-SonarQube/compare/v1.4.15...v1.4.16) (2026-12-13)
+
+### 🐛 Bug Fixes
+
+* **docker:** bump alpine from 3.24 to 3.25 in /src/sonarqube ([#19](https://github.com/bauer-group/XPD-SonarQube/issues/19)) ([305fa27](https://github.com/bauer-group/XPD-SonarQube/commit/305fa273a4aaff4611e5534be1111f2962567261))
+
+### 🔧 Maintenance
+
+* update Dockerfile version to 1.4.15 ([5694d09](https://github.com/bauer-group/XPD-SonarQube/commit/5694d090d9679541bd511ad6d5996fd4a43ed1f9))
+* update Dockerfile version to 1.4.15 ([36899b0](https://github.com/bauer-group/XPD-SonarQube/commit/36899b0a3ec33d09c5ac2fe58cf09679c807f4a3))
+
 ## [1.4.15](https://github.com/bauer-group/XPD-SonarQube/compare/v1.4.14...v1.4.15) (2026-12-13)
 
 ### 🔧 Maintenance
