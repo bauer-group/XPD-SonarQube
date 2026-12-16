@@ -4,6 +4,14 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [1.4.18](https://github.com/bauer-group/XPD-SonarQube/compare/v1.4.17...v1.4.18) (2026-12-16)
+
+### 🔧 Maintenance
+
+* **deps:** update base image sonarqube, postgres [skip ci] ([cef05e4](https://github.com/bauer-group/XPD-SonarQube/commit/cef05e4e069a7fc4b78cd549006b07a97435de77))
+* update Dockerfile version to 1.4.17 ([445d16d](https://github.com/bauer-group/XPD-SonarQube/commit/445d16d1373578dde6906c3962ebf681ab966dac))
+* update Dockerfile version to 1.4.17 ([b51d7a5](https://github.com/bauer-group/XPD-SonarQube/commit/b51d7a517db0fdeecc910c4974ad0f04256e2f81))
+
 ## [1.4.17](https://github.com/bauer-group/XPD-SonarQube/compare/v1.4.16...v1.4.17) (2026-12-15)
 
 ### 🔧 Maintenance
